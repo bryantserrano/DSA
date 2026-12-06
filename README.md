@@ -1,2 +1,1 @@
-# DSA
-# DSA
+In this repo, I will start demonstrating my knowledge with Linked Lists.
